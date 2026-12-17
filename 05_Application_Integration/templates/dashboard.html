@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense Dashboard</title>
+</head>
+<body>
+
+    <h1>Expense Dashboard</h1>
+
+    {% if expenses %}
+
+        {% for expense in expenses %}
+
+            <h3>{{ expense[1] }}</h3>
+
+            <p>Amount: Rs. {{ expense[2] }}</p>
+            <p>Category: {{ expense[3] }}</p>
+            <p>Type: {{ expense[4] }}</p>
+            <p>Date: {{ expense[5] }}</p>
+
+            <hr>
+
+        {% endfor %}
+
+    {% else %}
+
+        <p>No transactions found!</p>
+
+    {% endif %}
+
+    <a href="/">Back to Home</a>
+
+</body>
+</html>
